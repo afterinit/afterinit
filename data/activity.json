@@ -1,9 +1,27 @@
 {
   "schema_version": 1,
   "username": "afterinit",
-  "generated_at": "2026-12-01T01:59:17Z",
+  "generated_at": "2026-12-02T02:23:46Z",
   "source": "github-api",
   "events": [
+    {
+      "id": "21848947035",
+      "type": "ReleaseEvent",
+      "action": "RELEASE",
+      "timestamp": "2026-12-01T10:07:56Z",
+      "repo": "e_loolc_shower_app",
+      "branch": null,
+      "commit_count": 0
+    },
+    {
+      "id": "28827550567",
+      "type": "PushEvent",
+      "action": "PUSH",
+      "timestamp": "2026-12-01T10:05:43Z",
+      "repo": "e_loolc_shower_app",
+      "branch": "main",
+      "commit_count": 0
+    },
     {
       "id": "21384725805",
       "type": "ForkEvent",
@@ -106,11 +124,11 @@
   ],
   "commits": [
     {
-      "sha": "7f7710f584a3a5c39d524ccdd6ec96de9c315ce7",
-      "message": "Add loolc shower Android app",
+      "sha": "72d638e902d09fdf1a382e755dc2efc8b8f132be",
+      "message": "取消手动确认刷新",
       "repo": "e_loolc_shower_app",
-      "branch": "default",
-      "timestamp": "2026-11-23T07:57:45Z"
+      "branch": "main",
+      "timestamp": "2026-12-01T10:04:41Z"
     }
   ],
   "repos": [
@@ -119,7 +137,7 @@
       "description": "专为湖北民族大学高校学子打造的获取洗澡码APP",
       "language": "Java",
       "topics": [],
-      "pushed_at": "2026-11-23T08:15:34Z",
+      "pushed_at": "2026-12-01T10:07:56Z",
       "url": "https://github.com/afterinit/e_loolc_shower_app"
     },
     {
@@ -172,27 +190,21 @@
     }
   ],
   "latest_push": {
-    "timestamp": "2026-11-18T07:10:30Z",
-    "repo": "e_loolc_curriculum_app",
+    "timestamp": "2026-12-01T10:05:43Z",
+    "repo": "e_loolc_shower_app",
     "branch": "main",
-    "message": "public push · commit detail unavailable",
-    "commit_count": 0
+    "message": "取消手动确认刷新",
+    "commit_count": 1
   },
   "stats": {
-    "window_start": "2026-11-25",
-    "window_end": "2026-12-01",
-    "commits": 0,
-    "pushes": 0,
-    "active_repos": 0,
-    "active_days": 0,
-    "most_active": null,
+    "window_start": "2026-11-26",
+    "window_end": "2026-12-02",
+    "commits": 1,
+    "pushes": 1,
+    "active_repos": 1,
+    "active_days": 1,
+    "most_active": "e_loolc_shower_app",
     "daily": [
-      {
-        "date": "2026-11-25",
-        "day": "WED",
-        "commits": 0,
-        "pushes": 0
-      },
       {
         "date": "2026-11-26",
         "day": "THU",
@@ -226,42 +238,18 @@
       {
         "date": "2026-12-01",
         "day": "TUE",
+        "commits": 1,
+        "pushes": 1
+      },
+      {
+        "date": "2026-12-02",
+        "day": "WED",
         "commits": 0,
         "pushes": 0
       }
     ],
     "matrix": [
       {
-        "date": "2026-11-25",
-        "day": "WED",
-        "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
         "date": "2026-11-26",
         "day": "THU",
         "hours": [
@@ -414,6 +402,36 @@
       {
         "date": "2026-12-01",
         "day": "TUE",
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "date": "2026-12-02",
+        "day": "WED",
         "hours": [
           0,
           0,
