@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "username": "afterinit",
-  "generated_at": "2026-12-06T07:28:50Z",
+  "generated_at": "2026-12-06T20:28:58Z",
   "source": "github-api",
   "events": [
     {
@@ -197,20 +197,14 @@
     "commit_count": 1
   },
   "stats": {
-    "window_start": "2026-11-30",
-    "window_end": "2026-12-06",
+    "window_start": "2026-12-01",
+    "window_end": "2026-12-07",
     "commits": 1,
     "pushes": 1,
     "active_repos": 1,
     "active_days": 1,
     "most_active": "e_loolc_shower_app",
     "daily": [
-      {
-        "date": "2026-11-30",
-        "day": "MON",
-        "commits": 0,
-        "pushes": 0
-      },
       {
         "date": "2026-12-01",
         "day": "TUE",
@@ -246,39 +240,15 @@
         "day": "SUN",
         "commits": 0,
         "pushes": 0
+      },
+      {
+        "date": "2026-12-07",
+        "day": "MON",
+        "commits": 0,
+        "pushes": 0
       }
     ],
     "matrix": [
-      {
-        "date": "2026-11-30",
-        "day": "MON",
-        "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
       {
         "date": "2026-12-01",
         "day": "TUE",
@@ -432,6 +402,36 @@
       {
         "date": "2026-12-06",
         "day": "SUN",
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "day": "MON",
         "hours": [
           0,
           0,
