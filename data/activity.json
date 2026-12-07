@@ -1,9 +1,27 @@
 {
   "schema_version": 1,
   "username": "afterinit",
-  "generated_at": "2026-12-06T20:28:58Z",
+  "generated_at": "2026-12-07T08:05:23Z",
   "source": "github-api",
   "events": [
+    {
+      "id": "22506496984",
+      "type": "ReleaseEvent",
+      "action": "RELEASE",
+      "timestamp": "2026-12-07T06:16:34Z",
+      "repo": "e_loolc_curriculum_app",
+      "branch": null,
+      "commit_count": 0
+    },
+    {
+      "id": "22503156972",
+      "type": "WatchEvent",
+      "action": "STAR",
+      "timestamp": "2026-12-07T05:31:58Z",
+      "repo": "leak-check",
+      "branch": null,
+      "commit_count": 0
+    },
     {
       "id": "21848947035",
       "type": "ReleaseEvent",
@@ -124,6 +142,20 @@
   ],
   "commits": [
     {
+      "sha": "aa0947879cc3541893c2f5a5a5657e9cff4a5ae2",
+      "message": "Merge remote-tracking branch 'origin/main'",
+      "repo": "e_loolc_curriculum_app",
+      "branch": "main",
+      "timestamp": "2026-12-07T06:13:35Z"
+    },
+    {
+      "sha": "9f51ccd664e673d2abb9447ae12bbe6d6c81d921",
+      "message": "修复了出现教务系统会话已失效的问题",
+      "repo": "e_loolc_curriculum_app",
+      "branch": "main",
+      "timestamp": "2026-12-07T06:13:12Z"
+    },
+    {
       "sha": "72d638e902d09fdf1a382e755dc2efc8b8f132be",
       "message": "取消手动确认刷新",
       "repo": "e_loolc_shower_app",
@@ -132,6 +164,14 @@
     }
   ],
   "repos": [
+    {
+      "name": "e_loolc_curriculum_app",
+      "description": "专为湖北民族大学设计的课表APP",
+      "language": "Java",
+      "topics": [],
+      "pushed_at": "2026-12-07T06:16:33Z",
+      "url": "https://github.com/afterinit/e_loolc_curriculum_app"
+    },
     {
       "name": "e_loolc_shower_app",
       "description": "专为湖北民族大学高校学子打造的获取洗澡码APP",
@@ -147,14 +187,6 @@
       "topics": [],
       "pushed_at": "2026-11-18T11:41:26Z",
       "url": "https://github.com/afterinit/learning_pass"
-    },
-    {
-      "name": "e_loolc_curriculum_app",
-      "description": "专为湖北民族大学设计的课表APP",
-      "language": "Java",
-      "topics": [],
-      "pushed_at": "2026-11-18T07:10:29Z",
-      "url": "https://github.com/afterinit/e_loolc_curriculum_app"
     },
     {
       "name": "one-netdisc",
@@ -199,9 +231,9 @@
   "stats": {
     "window_start": "2026-12-01",
     "window_end": "2026-12-07",
-    "commits": 1,
+    "commits": 3,
     "pushes": 1,
-    "active_repos": 1,
+    "active_repos": 2,
     "active_days": 1,
     "most_active": "e_loolc_shower_app",
     "daily": [
@@ -244,7 +276,7 @@
       {
         "date": "2026-12-07",
         "day": "MON",
-        "commits": 0,
+        "commits": 2,
         "pushes": 0
       }
     ],
@@ -447,7 +479,7 @@
           0,
           0,
           0,
-          0,
+          2,
           0,
           0,
           0,
