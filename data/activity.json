@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "username": "afterinit",
-  "generated_at": "2026-12-08T18:21:31Z",
+  "generated_at": "2026-12-09T11:17:53Z",
   "source": "github-api",
   "events": [
     {
@@ -11,6 +11,15 @@
       "timestamp": "2026-12-07T06:16:34Z",
       "repo": "e_loolc_curriculum_app",
       "branch": null,
+      "commit_count": 0
+    },
+    {
+      "id": "29546311679",
+      "type": "PushEvent",
+      "action": "PUSH",
+      "timestamp": "2026-12-07T06:13:55Z",
+      "repo": "e_loolc_curriculum_app",
+      "branch": "main",
       "commit_count": 0
     },
     {
@@ -145,13 +154,6 @@
       "repo": "e_loolc_curriculum_app",
       "branch": "main",
       "timestamp": "2026-12-07T06:13:12Z"
-    },
-    {
-      "sha": "72d638e902d09fdf1a382e755dc2efc8b8f132be",
-      "message": "取消手动确认刷新",
-      "repo": "e_loolc_shower_app",
-      "branch": "main",
-      "timestamp": "2026-12-01T10:04:41Z"
     }
   ],
   "repos": [
@@ -213,19 +215,19 @@
     }
   ],
   "latest_push": {
-    "timestamp": "2026-12-01T10:05:43Z",
-    "repo": "e_loolc_shower_app",
+    "timestamp": "2026-12-07T06:13:55Z",
+    "repo": "e_loolc_curriculum_app",
     "branch": "main",
-    "message": "取消手动确认刷新",
+    "message": "Merge remote-tracking branch 'origin/main'",
     "commit_count": 1
   },
   "stats": {
     "window_start": "2026-12-03",
     "window_end": "2026-12-09",
     "commits": 2,
-    "pushes": 0,
+    "pushes": 1,
     "active_repos": 1,
-    "active_days": 0,
+    "active_days": 1,
     "most_active": "e_loolc_curriculum_app",
     "daily": [
       {
@@ -256,7 +258,7 @@
         "date": "2026-12-07",
         "day": "MON",
         "commits": 2,
-        "pushes": 0
+        "pushes": 1
       },
       {
         "date": "2026-12-08",
