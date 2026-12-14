@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "username": "afterinit",
-  "generated_at": "2026-12-13T21:31:25Z",
+  "generated_at": "2026-12-14T13:59:57Z",
   "source": "github-api",
   "events": [
     {
@@ -117,15 +117,6 @@
       "type": "PushEvent",
       "action": "PUSH",
       "timestamp": "2026-11-18T07:10:30Z",
-      "repo": "e_loolc_curriculum_app",
-      "branch": "main",
-      "commit_count": 0
-    },
-    {
-      "id": "27086703262",
-      "type": "CreateEvent",
-      "action": "CREATE",
-      "timestamp": "2026-11-12T07:06:45Z",
       "repo": "e_loolc_curriculum_app",
       "branch": "main",
       "commit_count": 0
